@@ -45,7 +45,7 @@ My projects explore real world applications of data science across economics, he
 
 - [Data Science Portfolio](https://github.com/zxinah/portfolio) — Featured projects, research experience, methodologies, and technical skills.
 - [Published Analyses](https://rpubs.com/zainah) — Statistical analyses, research reports, and interactive visualizations.
-- [NYC Inflation and Wage Analysis][View Project Repository](https://github.com/zxinah/nyc-inflation-wage-analysis) | [Published Analysis](https://rpubs.com/zainah/1479207)) — An investigation of wage growth, inflation, and purchasing power in New York.
+- [NYC Inflation and Wage Analysis] (https://github.com/zxinah/nyc-inflation-wage-analysis) | [Published Analysis](https://rpubs.com/zainah/1479207)) — An investigation of wage growth, inflation, and purchasing power in New York.
 
 ## Let's Connect
 
